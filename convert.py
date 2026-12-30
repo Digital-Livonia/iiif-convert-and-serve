@@ -302,7 +302,7 @@ def convert(name):
 
 
         # Open image with vips
-        im = pyvips.Image.new_from_file( image )
+        im = pyvips.Image.new_from_file( image ).autorot()
         width = im.width
         height = im.height
 
